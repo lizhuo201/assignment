@@ -1,0 +1,862 @@
+{
+  "schemaVersion": "1.0",
+  "tool": "sw-3dprint-check",
+  "generated_at": "2026-12-16T18:35:26.842476+08:00",
+  "model": {
+    "title": "tractor_detailed.SLDPRT",
+    "path": "C:\\Users\\CHEMILUMINESCENCE\\Desktop\\SolidWorks-3DPrint-Project\\model\\tractor_detailed.SLDPRT",
+    "sw_version": 2026,
+    "process_id": 41212
+  },
+  "parameters": {
+    "build_volume_mm": [
+      220.0,
+      220.0,
+      250.0
+    ],
+    "min_wall_mm": 1.2,
+    "thin_feature_mm": 3.0,
+    "slender_aspect": 5.0,
+    "slender_max_dia_mm": 20.0
+  },
+  "summary": {
+    "status": "需修改后打印",
+    "reason": "存在尺寸超限或关键结构风险，建议按报告修改后再打印。",
+    "fail": 1,
+    "warning": 3,
+    "pass": 0
+  },
+  "findings": [
+    {
+      "id": "build_volume",
+      "status": "fail",
+      "severity": "critical",
+      "feature": "整件包络",
+      "message": "外形包络 [418.0, 248.0, 160.0] mm 超出成型空间 [220.0, 220.0, 250.0] mm。",
+      "suggestion": "拆分零件、缩小外形，或更换更大成型空间的打印机；优先沿最长轴切分。",
+      "evidence": {
+        "envelope_mm": [
+          418.0,
+          248.0,
+          160.0
+        ],
+        "build_volume_mm": [
+          220.0,
+          220.0,
+          250.0
+        ]
+      }
+    },
+    {
+      "id": "thin_wall",
+      "status": "warning",
+      "severity": "high",
+      "feature": "凸台-拉伸17",
+      "message": "检测到 1 处薄板结构，最薄约 3.0 mm，位于 凸台-拉伸17（投影重叠 100%）。",
+      "suggestion": "将壁厚增至 ≥ 1.2 mm（FDM 常用 ≥ 0.8~1.2 mm）；薄顶棚可加筋或加厚，避免翘曲与层间开裂。",
+      "evidence": {
+        "count": 1,
+        "thinnest": {
+          "body": "凸台-拉伸17",
+          "thickness_mm": 3.0,
+          "overlap": 1.0,
+          "min_area_mm2": 6064.0,
+          "faces": [
+            29,
+            34
+          ],
+          "axis": 1
+        }
+      }
+    },
+    {
+      "id": "overhang",
+      "status": "warning",
+      "severity": "medium",
+      "feature": "凸台-拉伸17",
+      "message": "检测到 20 个朝下/悬垂平面，总面积约 53956.83 mm²；最大位于 凸台-拉伸17（约 11416.0 mm²）。",
+      "suggestion": "调整打印方向使该面朝上，或添加支撑/斜面（>45°）与桥接优化；大平面建议重新摆放。",
+      "evidence": {
+        "count": 20,
+        "total_area_mm2": 53956.83,
+        "largest": {
+          "body": "凸台-拉伸17",
+          "face_index": 24,
+          "area_mm2": 11416.0,
+          "normal_z": -1.0
+        }
+      }
+    },
+    {
+      "id": "slender_fragile",
+      "status": "warning",
+      "severity": "medium",
+      "feature": "细长圆柱面(直径14.0mm)",
+      "message": "检测到 1 个细长外部圆柱结构，最长径比 6.07（直径 14.0 mm，长约 85.0 mm）。",
+      "suggestion": "加粗截面、缩短悬臂或增加支撑根部，避免打印/使用中折断；必要时分体打印后装配。",
+      "evidence": {
+        "count": 1,
+        "worst": {
+          "diameter_mm": 14.0,
+          "axial_length_mm": 85.0,
+          "aspect": 6.07,
+          "origin_mm": [
+            -175.0,
+            255.0,
+            0.0
+          ],
+          "axis": [
+            -0.0,
+            -1.0,
+            -0.0
+          ]
+        }
+      }
+    }
+  ],
+  "evidence": {
+    "measurements": {
+      "units": "mm",
+      "measurement_source": "SolidWorks API GetPartBox(True) + B-Rep cylindrical faces",
+      "envelope_mm": {
+        "length": 418.0,
+        "width": 248.0,
+        "height": 160.0,
+        "axis_order": "model_xyz"
+      },
+      "holes": [],
+      "compound_holes": [],
+      "slot_arc_candidates": [],
+      "cylindrical_faces": [
+        {
+          "diameter_mm": 116.0,
+          "origin_mm": [
+            -75.0,
+            65.0,
+            -75.0
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "area_mm2": 35023.669848,
+          "axial_length_mm": 96.106727,
+          "internal": false,
+          "loop_count": 3,
+          "edge_count": 24,
+          "body_index": 0,
+          "face_index": 37
+        },
+        {
+          "diameter_mm": 14.0,
+          "origin_mm": [
+            -175.0,
+            255.0,
+            0.0
+          ],
+          "axis": [
+            -0.0,
+            -1.0,
+            -0.0
+          ],
+          "area_mm2": 3738.495258,
+          "axial_length_mm": 85.0,
+          "internal": false,
+          "loop_count": 2,
+          "edge_count": 2,
+          "body_index": 0,
+          "face_index": 58
+        },
+        {
+          "diameter_mm": 44.0,
+          "origin_mm": [
+            -75.0,
+            65.0,
+            -80.0
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "area_mm2": 691.150384,
+          "axial_length_mm": 5.0,
+          "internal": false,
+          "loop_count": 2,
+          "edge_count": 2,
+          "body_index": 0,
+          "face_index": 72
+        },
+        {
+          "diameter_mm": 44.0,
+          "origin_mm": [
+            -75.0,
+            65.0,
+            -80.0
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "area_mm2": 691.150384,
+          "axial_length_mm": 5.0,
+          "internal": false,
+          "loop_count": 2,
+          "edge_count": 2,
+          "body_index": 0,
+          "face_index": 73
+        },
+        {
+          "diameter_mm": 72.0,
+          "origin_mm": [
+            100.0,
+            48.0,
+            -65.0
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "area_mm2": 18758.441908,
+          "axial_length_mm": 82.930521,
+          "internal": false,
+          "loop_count": 1,
+          "edge_count": 16,
+          "body_index": 0,
+          "face_index": 75
+        },
+        {
+          "diameter_mm": 28.0,
+          "origin_mm": [
+            100.0,
+            48.0,
+            -69.0
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "area_mm2": 351.858377,
+          "axial_length_mm": 4.0,
+          "internal": false,
+          "loop_count": 2,
+          "edge_count": 2,
+          "body_index": 0,
+          "face_index": 79
+        },
+        {
+          "diameter_mm": 28.0,
+          "origin_mm": [
+            100.0,
+            48.0,
+            -69.0
+          ],
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "area_mm2": 351.858377,
+          "axial_length_mm": 4.0,
+          "internal": false,
+          "loop_count": 2,
+          "edge_count": 2,
+          "body_index": 0,
+          "face_index": 80
+        }
+      ],
+      "errors": [],
+      "hole_count": 0,
+      "hole_groups": []
+    },
+    "summary": {
+      "title": "tractor_detailed.SLDPRT",
+      "path": "C:\\Users\\CHEMILUMINESCENCE\\Desktop\\SolidWorks-3DPrint-Project\\model\\tractor_detailed.SLDPRT",
+      "feature_count": 56,
+      "features": [
+        {
+          "name": "收藏",
+          "type": "FavoriteFolder",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "历史记录",
+          "type": "HistoryFolder",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "选择集",
+          "type": "SelectionSetFolder",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "传感器",
+          "type": "SensorFolder",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "设计活页夹",
+          "type": "DocsFolder",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "注解",
+          "type": "DetailCabinet",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "标注",
+          "type": "InkMarkupFolder",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "光源与相机",
+          "type": "EnvFolder",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "实体",
+          "type": "SolidBodyFolder",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "曲面实体",
+          "type": "SurfaceBodyFolder",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "备注",
+          "type": "CommentsFolder",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "方程式",
+          "type": "EqnFolder",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "材质 <未指定>",
+          "type": "MaterialFolder",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "前视基准面",
+          "type": "RefPlane",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "上视基准面",
+          "type": "RefPlane",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "右视基准面",
+          "type": "RefPlane",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "原点",
+          "type": "OriginProfileFeature",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "Tables",
+          "type": "ConfigTableFolder",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "草图1",
+          "type": "ProfileFeature",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "凸台-拉伸1",
+          "type": "Extrusion",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "草图2",
+          "type": "ProfileFeature",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "凸台-拉伸2",
+          "type": "ICE",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "草图3",
+          "type": "ProfileFeature",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "凸台-拉伸3",
+          "type": "ICE",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "草图4",
+          "type": "ProfileFeature",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "凸台-拉伸4",
+          "type": "ICE",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "草图5",
+          "type": "ProfileFeature",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "凸台-拉伸5",
+          "type": "ICE",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "草图6",
+          "type": "ProfileFeature",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "切除-拉伸1",
+          "type": "ICE",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "草图7",
+          "type": "ProfileFeature",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "切除-拉伸2",
+          "type": "ICE",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "草图8",
+          "type": "ProfileFeature",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "凸台-拉伸6",
+          "type": "ICE",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "草图9",
+          "type": "ProfileFeature",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "凸台-拉伸7",
+          "type": "ICE",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "草图10",
+          "type": "ProfileFeature",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "凸台-拉伸8",
+          "type": "ICE",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "草图11",
+          "type": "ProfileFeature",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "凸台-拉伸9",
+          "type": "ICE",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "草图12",
+          "type": "ProfileFeature",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "凸台-拉伸10",
+          "type": "ICE",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "草图13",
+          "type": "ProfileFeature",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "凸台-拉伸11",
+          "type": "ICE",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "草图14",
+          "type": "ProfileFeature",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "凸台-拉伸12",
+          "type": "ICE",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "草图15",
+          "type": "ProfileFeature",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "凸台-拉伸13",
+          "type": "ICE",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "草图16",
+          "type": "ProfileFeature",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "凸台-拉伸14",
+          "type": "ICE",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "草图17",
+          "type": "ProfileFeature",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "凸台-拉伸15",
+          "type": "ICE",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "草图18",
+          "type": "ProfileFeature",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "凸台-拉伸16",
+          "type": "ICE",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "草图19",
+          "type": "ProfileFeature",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        },
+        {
+          "name": "凸台-拉伸17",
+          "type": "ICE",
+          "error_code": 0,
+          "is_warning": false,
+          "health_status": "healthy"
+        }
+      ],
+      "faulty_features": [],
+      "warning_features": []
+    },
+    "bodies": [
+      {
+        "name": "凸台-拉伸17",
+        "body_index": 0,
+        "box_mm": [
+          418.0,
+          248.0,
+          160.0
+        ],
+        "min_dim_mm": 160.0,
+        "aspect": 2.612
+      },
+      {
+        "name": "凸台-拉伸7",
+        "body_index": 1,
+        "box_mm": [
+          50.0,
+          22.0,
+          50.0
+        ],
+        "min_dim_mm": 22.0,
+        "aspect": 2.273
+      }
+    ],
+    "downward_faces": [
+      {
+        "body": "凸台-拉伸17",
+        "face_index": 1,
+        "area_mm2": 67.64,
+        "normal_z": -1.0
+      },
+      {
+        "body": "凸台-拉伸17",
+        "face_index": 5,
+        "area_mm2": 79.21,
+        "normal_z": -1.0
+      },
+      {
+        "body": "凸台-拉伸17",
+        "face_index": 8,
+        "area_mm2": 6184.14,
+        "normal_z": -1.0
+      },
+      {
+        "body": "凸台-拉伸17",
+        "face_index": 10,
+        "area_mm2": 7548.0,
+        "normal_z": -1.0
+      },
+      {
+        "body": "凸台-拉伸17",
+        "face_index": 24,
+        "area_mm2": 11416.0,
+        "normal_z": -1.0
+      },
+      {
+        "body": "凸台-拉伸17",
+        "face_index": 35,
+        "area_mm2": 204.0,
+        "normal_z": -1.0
+      },
+      {
+        "body": "凸台-拉伸17",
+        "face_index": 38,
+        "area_mm2": 8889.32,
+        "normal_z": -1.0
+      },
+      {
+        "body": "凸台-拉伸17",
+        "face_index": 46,
+        "area_mm2": 90.0,
+        "normal_z": -1.0
+      },
+      {
+        "body": "凸台-拉伸17",
+        "face_index": 57,
+        "area_mm2": 166.0,
+        "normal_z": -1.0
+      },
+      {
+        "body": "凸台-拉伸17",
+        "face_index": 63,
+        "area_mm2": 117.0,
+        "normal_z": -1.0
+      },
+      {
+        "body": "凸台-拉伸17",
+        "face_index": 65,
+        "area_mm2": 9942.18,
+        "normal_z": -1.0
+      },
+      {
+        "body": "凸台-拉伸17",
+        "face_index": 74,
+        "area_mm2": 1520.53,
+        "normal_z": -1.0
+      },
+      {
+        "body": "凸台-拉伸17",
+        "face_index": 76,
+        "area_mm2": 3366.77,
+        "normal_z": -1.0
+      },
+      {
+        "body": "凸台-拉伸17",
+        "face_index": 81,
+        "area_mm2": 615.75,
+        "normal_z": -1.0
+      },
+      {
+        "body": "凸台-拉伸17",
+        "face_index": 87,
+        "area_mm2": 780.0,
+        "normal_z": -1.0
+      },
+      {
+        "body": "凸台-拉伸17",
+        "face_index": 94,
+        "area_mm2": 456.0,
+        "normal_z": -1.0
+      },
+      {
+        "body": "凸台-拉伸17",
+        "face_index": 100,
+        "area_mm2": 784.0,
+        "normal_z": -1.0
+      },
+      {
+        "body": "凸台-拉伸17",
+        "face_index": 111,
+        "area_mm2": 320.0,
+        "normal_z": -1.0
+      },
+      {
+        "body": "凸台-拉伸17",
+        "face_index": 115,
+        "area_mm2": 310.29,
+        "normal_z": -1.0
+      },
+      {
+        "body": "凸台-拉伸7",
+        "face_index": 4,
+        "area_mm2": 1100.0,
+        "normal_z": -1.0
+      }
+    ],
+    "thin_plates": [
+      {
+        "body": "凸台-拉伸17",
+        "thickness_mm": 3.0,
+        "overlap": 1.0,
+        "min_area_mm2": 6064.0,
+        "faces": [
+          29,
+          34
+        ],
+        "axis": 1
+      }
+    ],
+    "holes": [],
+    "cylindrical_face_count": 7,
+    "slender_cylinders": [
+      {
+        "diameter_mm": 14.0,
+        "axial_length_mm": 85.0,
+        "aspect": 6.07,
+        "origin_mm": [
+          -175.0,
+          255.0,
+          0.0
+        ],
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ]
+      }
+    ]
+  },
+  "screenshots": [
+    "C:\\Users\\CHEMILUMINESCENCE\\Desktop\\SolidWorks-3DPrint-Project\\verification\\3dprint_check\\screenshots\\3dprint_isometric.bmp",
+    "C:\\Users\\CHEMILUMINESCENCE\\Desktop\\SolidWorks-3DPrint-Project\\verification\\3dprint_check\\screenshots\\3dprint_front.bmp",
+    "C:\\Users\\CHEMILUMINESCENCE\\Desktop\\SolidWorks-3DPrint-Project\\verification\\3dprint_check\\screenshots\\3dprint_top.bmp",
+    "C:\\Users\\CHEMILUMINESCENCE\\Desktop\\SolidWorks-3DPrint-Project\\verification\\3dprint_check\\screenshots\\3dprint_right.bmp"
+  ]
+}

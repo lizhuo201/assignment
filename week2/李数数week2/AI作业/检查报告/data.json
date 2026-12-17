@@ -1,0 +1,703 @@
+{
+  "timestamp": "2026-12-15 23:03:26",
+  "part": "D:/李数数week2/model/tractor.SLDPRT",
+  "bed_mm": [
+    220.0,
+    220.0,
+    250.0
+  ],
+  "up_axis": "Y",
+  "bbox_mm": {
+    "xmin": -100.0,
+    "ymin": -0.0,
+    "zmin": -50.0,
+    "xmax": 105.0,
+    "ymax": 130.0,
+    "zmax": 50.0,
+    "dx": 205.0,
+    "dy": 130.0,
+    "dz": 100.0,
+    "raw_m": [
+      -0.1,
+      -6.938893903907228e-18,
+      -0.05,
+      0.10500000000000001,
+      0.13,
+      0.05
+    ]
+  },
+  "features": [
+    {
+      "name": "注解",
+      "type": "DetailCabinet",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": []
+    },
+    {
+      "name": "草图1",
+      "type": "ProfileFeature",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 28.0
+        }
+      ]
+    },
+    {
+      "name": "FT_底盘",
+      "type": "Extrusion",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 28.0
+        }
+      ]
+    },
+    {
+      "name": "草图2",
+      "type": "ProfileFeature",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 39.0
+        }
+      ]
+    },
+    {
+      "name": "FT_机罩",
+      "type": "ICE",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 39.0
+        }
+      ]
+    },
+    {
+      "name": "草图3",
+      "type": "ProfileFeature",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 39.0
+        }
+      ]
+    },
+    {
+      "name": "FT_驾驶室_后壁",
+      "type": "ICE",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 39.0
+        }
+      ]
+    },
+    {
+      "name": "草图4",
+      "type": "ProfileFeature",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 39.0
+        }
+      ]
+    },
+    {
+      "name": "FT_驾驶室_前壁",
+      "type": "ICE",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 39.0
+        }
+      ]
+    },
+    {
+      "name": "草图5",
+      "type": "ProfileFeature",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 39.0
+        }
+      ]
+    },
+    {
+      "name": "FT_驾驶室_左壁",
+      "type": "ICE",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 39.0
+        }
+      ]
+    },
+    {
+      "name": "草图6",
+      "type": "ProfileFeature",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 39.0
+        }
+      ]
+    },
+    {
+      "name": "FT_驾驶室_右壁",
+      "type": "ICE",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 39.0
+        }
+      ]
+    },
+    {
+      "name": "草图7",
+      "type": "ProfileFeature",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 114.0
+        }
+      ]
+    },
+    {
+      "name": "FT_车顶",
+      "type": "ICE",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 114.0
+        }
+      ]
+    },
+    {
+      "name": "草图8",
+      "type": "ProfileFeature",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 74.0
+        }
+      ]
+    },
+    {
+      "name": "FT_排气管",
+      "type": "ICE",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 74.0
+        }
+      ]
+    },
+    {
+      "name": "草图9",
+      "type": "ProfileFeature",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 109.0
+        }
+      ]
+    },
+    {
+      "name": "FT_排气管帽",
+      "type": "ICE",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 109.0
+        }
+      ]
+    },
+    {
+      "name": "草图10",
+      "type": "ProfileFeature",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 121.0
+        }
+      ]
+    },
+    {
+      "name": "FT_警示灯",
+      "type": "ICE",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 121.0
+        }
+      ]
+    },
+    {
+      "name": "草图11",
+      "type": "ProfileFeature",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 121.0
+        }
+      ]
+    },
+    {
+      "name": "FT_灯座",
+      "type": "ICE",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 121.0
+        }
+      ]
+    },
+    {
+      "name": "草图12",
+      "type": "ProfileFeature",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 30.0
+        }
+      ]
+    },
+    {
+      "name": "FT_后轮右",
+      "type": "ICE",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 30.0
+        }
+      ]
+    },
+    {
+      "name": "草图13",
+      "type": "ProfileFeature",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": []
+    },
+    {
+      "name": "FT_后轮左",
+      "type": "ICE",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 20.0
+        }
+      ]
+    },
+    {
+      "name": "草图14",
+      "type": "ProfileFeature",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 30.0
+        }
+      ]
+    },
+    {
+      "name": "FT_前轮右",
+      "type": "ICE",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 30.0
+        }
+      ]
+    },
+    {
+      "name": "草图15",
+      "type": "ProfileFeature",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": []
+    },
+    {
+      "name": "FT_前轮左",
+      "type": "ICE",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 14.0
+        }
+      ]
+    },
+    {
+      "name": "草图16",
+      "type": "ProfileFeature",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": []
+    },
+    {
+      "name": "FT_后轴",
+      "type": "ICE",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 62.0
+        }
+      ]
+    },
+    {
+      "name": "草图17",
+      "type": "ProfileFeature",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": []
+    },
+    {
+      "name": "FT_前轴",
+      "type": "ICE",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 62.0
+        }
+      ]
+    },
+    {
+      "name": "草图18",
+      "type": "ProfileFeature",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 25.0
+        }
+      ]
+    },
+    {
+      "name": "FT_右镜杆",
+      "type": "ICE",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 25.0
+        }
+      ]
+    },
+    {
+      "name": "草图19",
+      "type": "ProfileFeature",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 37.5
+        }
+      ]
+    },
+    {
+      "name": "FT_右镜面",
+      "type": "ICE",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 37.5
+        }
+      ]
+    },
+    {
+      "name": "草图20",
+      "type": "ProfileFeature",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": []
+    },
+    {
+      "name": "FT_左镜杆",
+      "type": "ICE",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 14.0
+        }
+      ]
+    },
+    {
+      "name": "草图21",
+      "type": "ProfileFeature",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": []
+    },
+    {
+      "name": "FT_左镜面",
+      "type": "ICE",
+      "health": "healthy",
+      "error_code": 0,
+      "dimensions": [
+        {
+          "name": "D1",
+          "value_mm": 3.0
+        }
+      ]
+    }
+  ],
+  "mesh": {
+    "tri_count": 2602,
+    "volume_mm3": 713640.3758512012,
+    "area_mm2": 144046.16437729495
+  },
+  "thickness_mm": {
+    "min": 1.9800000000000004,
+    "median": 11.940402325062836,
+    "samples": 1800,
+    "thin_area_mm2": 3626.0,
+    "thin_threshold": 2.5
+  },
+  "overhang": {
+    "angle": 45.0,
+    "area_mm2": 20866.823518900033,
+    "ratio": 0.14486205591871446,
+    "regions": [
+      {
+        "area_mm2": 4620.0,
+        "center_mm": [
+          15.0,
+          28.0,
+          9.3
+        ],
+        "bbox_mm": [
+          [
+            -95.0,
+            70.0
+          ],
+          [
+            28.0,
+            28.0
+          ],
+          [
+            -28.0,
+            28.0
+          ]
+        ]
+      },
+      {
+        "area_mm2": 4620.0,
+        "center_mm": [
+          -40.0,
+          28.0,
+          -9.3
+        ],
+        "bbox_mm": [
+          [
+            -95.0,
+            70.0
+          ],
+          [
+            28.0,
+            28.0
+          ],
+          [
+            -28.0,
+            28.0
+          ]
+        ]
+      },
+      {
+        "area_mm2": 1840.0,
+        "center_mm": [
+          -33.7,
+          114.0,
+          7.7
+        ],
+        "bbox_mm": [
+          [
+            -87.0,
+            -7.0
+          ],
+          [
+            114.0,
+            114.0
+          ],
+          [
+            -23.0,
+            23.0
+          ]
+        ]
+      },
+      {
+        "area_mm2": 1840.0,
+        "center_mm": [
+          -60.3,
+          114.0,
+          -7.7
+        ],
+        "bbox_mm": [
+          [
+            -87.0,
+            -7.0
+          ],
+          [
+            114.0,
+            114.0
+          ],
+          [
+            -23.0,
+            23.0
+          ]
+        ]
+      },
+      {
+        "area_mm2": 929.0,
+        "center_mm": [
+          76.0,
+          23.9,
+          -9.9
+        ],
+        "bbox_mm": [
+          [
+            71.4,
+            105.0
+          ],
+          [
+            23.0,
+            28.0
+          ],
+          [
+            -30.0,
+            30.0
+          ]
+        ]
+      },
+      {
+        "area_mm2": 700.0,
+        "center_mm": [
+          96.7,
+          28.0,
+          9.3
+        ],
+        "bbox_mm": [
+          [
+            80.0,
+            105.0
+          ],
+          [
+            28.0,
+            28.0
+          ],
+          [
+            -28.0,
+            28.0
+          ]
+        ]
+      }
+    ]
+  },
+  "features_matched": {
+    "thin": [
+      "FT_驾驶室_后壁",
+      "FT_驾驶室_前壁",
+      "FT_驾驶室_左壁",
+      "FT_驾驶室_右壁"
+    ],
+    "small": [
+      "FT_排气管",
+      "FT_排气管帽",
+      "FT_警示灯",
+      "FT_灯座",
+      "FT_右镜杆",
+      "FT_右镜面",
+      "FT_左镜杆",
+      "FT_左镜面"
+    ],
+    "overhang": [
+      "FT_底盘",
+      "FT_机罩",
+      "FT_驾驶室_后壁",
+      "FT_驾驶室_前壁",
+      "FT_驾驶室_左壁",
+      "FT_驾驶室_右壁",
+      "FT_车顶",
+      "FT_后轮右",
+      "FT_后轮左",
+      "FT_前轮右",
+      "FT_前轮左"
+    ]
+  },
+  "views": [
+    "D:\\李数数week2\\检查报告\\images\\tractor_isometric.png",
+    "D:\\李数数week2\\检查报告\\images\\tractor_front.png",
+    "D:\\李数数week2\\检查报告\\images\\tractor_top.png",
+    "D:\\李数数week2\\检查报告\\images\\tractor_right.png",
+    "D:\\李数数week2\\检查报告\\images\\tractor_left.png",
+    "D:\\李数数week2\\检查报告\\images\\tractor_back.png"
+  ],
+  "stl": "D:\\李数数week2\\检查报告\\tractor.stl"
+}
