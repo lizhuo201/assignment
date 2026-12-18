@@ -38,7 +38,9 @@ def bounding_box_mm(doc):
         bodies = doc.GetBodies2(0, True)  # 0 = solid body
         if not bodies:
             return None
-        box = bodies[0].GetBodyBox()  # 米: xmin,ymin,zmin,xmax,ymax,zmax
+        box = bodies[0].GetBodyBox  # 米: xmin,ymin,zmin,xmax,ymax,zmax
+        if callable(box):
+            box = box()
         return tuple(round((box[i + 3] - box[i]) * 1000, 1) for i in range(3))
     except Exception:
         return None
@@ -48,10 +50,10 @@ def feature_tree(doc):
     """返回 [(特征名, 类型), ...]。"""
     feats = []
     try:
-        feat = doc.FirstFeature()
+        feat = doc.FirstFeature
         while feat is not None:
-            feats.append((feat.Name, feat.GetTypeName2()))
-            feat = feat.GetNextFeature()
+            feats.append((feat.Name, feat.GetTypeName2))
+            feat = feat.GetNextFeature
     except Exception:
         pass
     return feats
@@ -102,7 +104,9 @@ def main():
     os.makedirs(args.out, exist_ok=True)
 
     _sw, doc = connect()
-    title = doc.GetTitle()
+    title = doc.GetTitle
+    if callable(title):
+        title = title()
     size = bounding_box_mm(doc)
     feats = feature_tree(doc)
     shots = export_views(doc, args.out)
