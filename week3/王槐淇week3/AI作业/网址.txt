@@ -1,0 +1,9 @@
+王槐淇 week3 AI 作业 - 粒子圣诞树（星愿树 Wishpine）
+
+在线访问网址：
+https://intimate-chocolate-imodio3y.edgeone.dev/?eo_token=25fd7f30339d03acbfb73f8bd250d32f&eo_time=1797944959
+
+说明：
+- 上述网址带有访问令牌（eo_token / eo_time），直接打开不带参数的根地址会返回 401，请使用完整网址。
+- 同目录下的 dist 文件夹为网站构建产物（静态站点）。
+- 若网址令牌过期，可按老师/群里的教程重新生成访问链接。
